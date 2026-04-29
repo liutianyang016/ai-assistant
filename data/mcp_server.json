@@ -1,0 +1,57 @@
+{
+  "mcpServers": {
+    "NN87gbXYp-h2So23OBO7X": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "mcp-server-okppt"
+      ],
+      "installSource": "manual",
+      "name": "okppt",
+      "baseUrl": "",
+      "isActive": true,
+      "isTrusted": true,
+      "installedAt": 1776844526739,
+      "trustedAt": 1776844526739
+    },
+    "3RSXrcxcS9O9sV6GI6Qfl": {
+      "type": "streamableHttp",
+      "url": "https://mcp.api-inference.modelscope.net/d807980985c445/mcp",
+      "installSource": "manual",
+      "name": "realtime",
+      "baseUrl": "https://mcp.api-inference.modelscope.net/d807980985c445/mcp",
+      "isActive": true,
+      "isTrusted": true,
+      "installedAt": 1776665380719,
+      "trustedAt": 1776665380719
+    },
+    "ZX7Vti4Dy88O4AqBq14D_": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/username/Desktop",
+        "/path/to/other/allowed/dir"
+      ],
+      "installSource": "manual",
+      "name": "filesystem",
+      "baseUrl": "",
+      "isActive": true,
+      "isTrusted": true,
+      "installedAt": 1775113161130,
+      "trustedAt": 1775113161130
+    },
+    "AK5KtJBAsrGu79tQv7FHK": {
+      "type": "sse",
+      "url": "https://mcp.api-inference.modelscope.net/003057f5fdb24b/sse",
+      "installSource": "manual",
+      "name": "12306-mcp",
+      "baseUrl": "https://mcp.api-inference.modelscope.net/003057f5fdb24b/sse",
+      "isActive": true,
+      "isTrusted": true,
+      "installedAt": 1775112860786,
+      "trustedAt": 1775112860786
+    }
+  }
+}
